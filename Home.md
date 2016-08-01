@@ -5,4 +5,5 @@
 다음 강의를 참조했다.  
 [리눅스 프로그래밍(금오공대 전준철)](http://www.kocw.net/home/search/kemView.do?kemId=1057358)
 
--[[fork]]
+-[[fork]]  
+-[[리눅스에서의 파일 다루기]]  
