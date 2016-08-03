@@ -6,6 +6,7 @@
 [리눅스 프로그래밍(금오공대 전준철)](http://www.kocw.net/home/search/kemView.do?kemId=1057358)  
 [Pthread](http://www.joinc.co.kr/w/Site/Thread/Beginning/PthreadApiReference)  
 [FALINUX C 라이브러리](http://forum.falinux.com/zbxe/index.php?mid=C_LIB)  
+(예정)[CS61, Lecture 22, November 17, 2011 (Stephen Chong, Harvard School of Engineering and Applied Sciences)](http://cs61.seas.harvard.edu/cs61wiki/images/0/0b/Lec22-Files.pdf)  
 
 -[[fork]]  
 -[[리눅스에서의 파일 다루기]]  
