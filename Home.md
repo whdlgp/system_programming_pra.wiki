@@ -18,3 +18,4 @@
 -[[pthread]]  
 
 -[[Robust I/O]]  
+-[[dup]]  
