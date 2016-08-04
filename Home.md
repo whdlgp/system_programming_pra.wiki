@@ -19,3 +19,4 @@
 
 -[[Robust I/O]]  
 -[[dup]]  
+-[[pipe]]  
